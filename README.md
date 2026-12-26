@@ -152,4 +152,6 @@ Rime 配合 Lua 插件可實現更多功能，例如 Google 翻譯及搜尋建�
 - [薄荷拼音](https://github.com/Mintimate/oh-my-rime)
 - [霧凇拼音](https://github.com/iDvel/rime-ice)
 - [粵語拼音輸入方案](https://github.com/rime/rime-cantonese) — 粵語詞庫
+- [八股文語法模型](https://github.com/lotem/rime-octagram-data) — `zh-hant-cantonese.gram` 的底本（LGPL-3.0）
+- [八股文詞彙表](https://github.com/rime/rime-essay) — `essay-cantonese.txt` 的主要詞表（LGPL-3.0）
 - [融合拼音](https://github.com/tumuyan/rime-melt) — 維基及動漫詞庫
