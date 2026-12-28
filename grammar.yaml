@@ -1,6 +1,6 @@
 # Rime configuration
 
-# 利用繁體中文及粵語語料微調的語法模型，參見 https://github.com/JACKCHAN000/rime-corpus-processing
+# Traditional Chinese + Cantonese model, see https://github.com/JACKCHAN000/rime-corpus-processing
 hant-cantonese:
   grammar:
     language: zh-hant-cantonese
@@ -13,6 +13,8 @@ hant-cantonese:
   translator/contextual_suggestions: true
   translator/max_homophones: 7
   translator/max_homographs: 7
+  translator/max_sentences: 3              # 最多生成 3 條整句候選（預設為 1）
+  translator/sentence_cutoff_threshold: 100 # 放寬分差截斷門檻，確保能輸出多句
 
 hant:
   grammar:
